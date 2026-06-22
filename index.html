@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>визитка ТНС ЭНЕРГО НН</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=PT+Mono&family=Russo+One&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+<body>
+
+    <section class="head">
+        <div class="background-image"></div>
+        <div class="title-head">
+            <p class="head-title">
+    <span class="gradient">НАДЁЖНЫЙ</span><br>
+    ПОСТАВЩИК ЭНЕРГИИ ДЛЯ ВАС
+</p>
+            <p class="subtitle-head">Удобно передавать показания, задавать вопросы</p>
+        </div>
+    </section>
+
+ <section class="AboutTheCompany">
+    <div class="container">
+
+        <div class="left">
+            <p class="title-company-text">О КОМПАНИИ</p>
+        </div>
+        <div class="block-company">
+                <p class="company-text">
+                    <span class="gradient">ПАО “ТНС ЭНЕРГО НН”</span> -
+                    КРУПНЕЙШИЙ ПОСТАВЩИК ЭЛЕКТРОЭНЕРГИИ В НИЖЕГОРОДСКОЙ ОБЛАСТИ
+                </p>
+        </div>
+            <p class="description">
+                Основными видами деятельности ПАО «ТНС энерго НН» являются покупка электрической энергии на оптовом и розничном рынках и её продажа физическим и юридическим лицам на территории Нижегородской области.
+            </p>
+
+        <div class="twenty-years">
+            <p class="twenty">20</p>
+            <div class="twenty-text-side">
+                <p class="year">лет</p>
+                <p class="energy">ПОСТАВЛЯЕМ ЭЛЕКТРОЭНЕРГИЮ</p>
+            </div>
+        </div>
+
+        <div class="image-company"></div>
+
+    </div>
+</section>
+
+<section class="InfoDecor">
+
+    <div class="info-top-text">
+        <p class="info-title-green">Лидерство на региональном рынке энергоснабжения</p>
+        <p class="info-title-white">и развитие компании в интересах акционеров и потребителей</p>
+    </div>
+
+    <div class="info-items">
+
+        <div class="info-item">
+            <div class="circle"></div>
+            <p class="info-item-title">НАДЕЖНОСТЬ</p>
+            <p class="info-item-text">
+                Компания является гарантирующим поставщиком электроэнергии в Нижегородской области
+            </p>
+        </div>
+
+        <div class="info-item">
+            <div class="circle"></div>
+            <p class="info-item-title">УДОБНЫЕ СЕРВИСЫ</p>
+            <p class="info-item-text">
+                Единая справочная служба,личный кабинет,мобильное приложение,электронная квитанция
+            </p>
+        </div>
+
+        <div class="info-item">
+            <div class="circle"></div>
+            <p class="info-item-title">РАЗВИТАЯ СЕТЬ</p>
+            <p class="info-item-text">
+                17 Представительств и Управление компании,8 отделений и 44 Центра обслуживания клиентов в каждом районе области
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+    <section class="history">
+    <div class="container">
+    <p class="title-history">ИСТОРИЯ КОМПАНИИ</p>
+
+<div class="decor-history">
+    <p class="twentyfife">2005</p>
+    <p class="data">1 апреля</p>
+
+    <div class="line"></div>
+
+    <p class="info">
+        Публичное акционерное общество “ТНС энерго Нижний Новгород” зарегистрировано в это время.
+    </p>
+</div>
+
+    <div class="info-hitory">
+        <div class="image-box"></div>
+
+        <div>
+            <p class="title-info-hitory">Основное направление:</p>
+            <p class="history-text">
+                Компания обслуживает по договорам более 36 тысяч юридических лиц,из которых более 4,4 тысяч договоров заключены с потребителями,финансируемыми из бюджетов различных уровней,и более 1,3 млн лицевых счётов физических лиц, что составляет более 80% розничного рынка электроэнергии с Нижегородской области.
+            </p>
+        </div>
+    </div>
+    </div>
+
+</section>
+
+<section class="news">
+    <div class="container">
+        <div class="title-news">
+            <p class="title-news-text">НОВОСТИ И СОБЫТИЯ</p>
+        </div>
+        
+        <!-- ОСТАВЛЯЕМ ТОЛЬКО ОДИН БЛОК ТУТ -->
+        <div class="news-block is-collapsed" id="news-container">
+        </div>
+
+        <div class="more-news">
+            <a href="javascript:void(0)" id="show-more">ещё новости</a>
+        </div>
+        <!-- POPUP НОВОСТИ -->
+<div class="news-popup" id="news-popup">
+
+    <div class="news-popup-content">
+
+        <img src="assets/krestik.svg" class="news-close" alt="">
+
+        <p class="news-popup-date" id="news-popup-date"></p>
+
+        <p class="news-popup-title" id="news-popup-title"></p>
+
+        <p class="news-popup-text" id="news-popup-text"></p>
+
+    </div>
+
+</div>
+    </div>
+</section>
+
+
+   <section class="services">
+    <div class="container">
+
+        <p class="title-services-text">НАШИ УСЛУГИ</p>
+
+        <div class="services-wrapper">
+
+            <button class="arrow left">
+                <img src="assets/LintArrowLeft.svg" alt="">
+            </button>
+
+            <div class="services-viewport">
+                <div class="services-track">
+
+                    <div class="service-card" data-img="assets/waterpopap.svg">ПРИБОРЫ УЧЕТА ВОДЫ</div>
+                    <div class="service-card" data-img="assets/AIRpopap.svg">ПРИБОРЫ УЧЕТА ГАЗА</div>
+                    <div class="service-card" data-img="assets/cloudpopap.svg">ПРИБОРЫ УЧЕТА ТЕПЛА</div>
+                    <div class="service-card" data-img="assets/elektromontajpopap.svg">ЭЛЕКТРО - МОНТАЖНЫЕ РАБОТЫ</div>
+                    <div class="service-card" data-img="assets/ElectroStanciiPopAp.svg">ЭЛЕКТРИЧЕСКИЕ ЗАРЯДНЫЕ СТАНЦИИ</div>
+
+                </div>
+            </div>
+
+            <button class="arrow right">
+                <img src="assets/LintArrowRight.svg" alt="">
+            </button>
+
+        </div>
+    </div>
+
+    <!-- POPUP -->
+    <div class="popup" id="popup">
+        <div class="popup-content">
+            <img src="assets/krestik.svg" class="close" alt="">
+            <img id="popup-img" src="" alt="">
+        </div>
+    </div>
+
+</section>
+
+    <section class="contacts">
+        <div class="container">
+        <div class="title-contacts">
+            <p class="title-contacts-text">КОНТАКТЫ</p>
+        </div>
+
+        <div class="contacts-block">
+            <p class="number">8 (831) 267 12 95</p>
+            <ul>
+                <li>По этому номеру вы можете:</li>
+                <li>узнать баланс лицевого счёта;</li>
+                <li>передать показания;</li>
+                <li>получить телефоны аварийных служб;</li>
+                <li>узнать о сроках и способах оплаты;</li>
+                <li>уточнить информацию о состоянии прибора учёта;</li>
+                <li>получить информацию о способах и порядке замены прибора учёта.</li>
+            </ul>
+        </div>
+        </div>
+    </section>
+
+    <section class="centers">
+        <div class="container">
+        <p class="title-centers">ЦЕНТРЫ ОБСЛУЖИВАНИЯ КЛИЕНТОВ</p>
+
+        <div class="centers-block">
+            <p class="title-center">ГОРОДСКОЕ ОТДЕЛЕНИЕ</p>
+            <p class="address-1"><br>Нижегородская область,г.Нижний Новгород,ул.Щербакова,д.6</p>
+            <p class="address-2">Нижегородская область,г.Нижний Новгород,ул.Бекетова,3б</p>
+            <p class="address-3">Нижегородская область,г.Дзержинск,ул.Урицкого,д.10А</p>
+        </div>
+        </div>
+    </section>
+<div class="container">
+<div class="green-line"></div>
+</div>
+<footer class="footer">
+    <div class="container"></div>
+    <div class="footer-column">
+        <h2>Ссылки</h2>
+        <div class="social-icons">
+            <a href="https://max.ru/id5260148520_biz"><img src="assets/max.svg" alt="MAX"></a>
+            <a href="https://vk.com/tns_energo_nn"><img src="assets/vk.svg" alt="VK"></a>
+            <a href="https://t.me/tns_energo_nn"><img src="assets/telegram.svg" alt="Telegram"></a>
+            <a href="https://nn.tns-e.ru/"><img src="assets/TNSsaite.svg" alt="TNS Site"></a>
+        </div>
+        <div class="social-icons secondary">
+            <a href="#"><img src="assets/TNSlogo.svg" alt="Logo"></a>
+            <a href="https://vk.com/n_r_u"><img src="assets/NRY.svg" alt="NRY"></a> <!-- Ссылка не указана -->
+        </div>
+    </div>
+
+    <div class="footer-column">
+        <h2>Разработали</h2>
+        <div class="developers-info">
+            <p>Курсант: Ахмедова Элизабет Адашваевна</p>
+            <p>Руководитель Дп: Большакова-Стрекалова Анна Викторовна</p>
+            <p>Консультант: Пензина Анастасия Александровна</p>
+        </div>
+    </div>
+</div>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>

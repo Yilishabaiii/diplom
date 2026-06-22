@@ -1,0 +1,1118 @@
+/* ===== БАЗА ===== */
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+p, li {
+    font-family: 'PT Mono', monospace;
+    font-size: 32px;
+}
+
+.head-title,
+.title-company-text,
+.company-text {
+    font-family: 'Russo One', sans-serif;
+}
+
+/* ===== ГРАДИЕНТ ТЕКСТА ===== */
+.gradient {
+    background: linear-gradient(90deg, #2AFF0D, #EEFF00);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ===== HEADER ===== */
+.head {
+    position: relative;
+    height: 100vh;
+    color: white;
+}
+
+.background-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url('images/bcrd.png') center/cover no-repeat;
+    z-index: -1;
+}
+
+.title-head {
+    position: absolute;
+    bottom: 80px;
+    left: 60px;
+}
+
+.head-title {
+    font-size: 64px;
+    line-height: 1.1;
+}
+
+.subtitle-head {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+/* ===== ОБЩИЙ КОНТЕЙНЕР ===== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0px 20px;
+}
+
+/* ===== ABOUT COMPANY ===== */
+.AboutTheCompany .container {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 60px;
+}
+
+.AboutTheCompany {
+    display: flex;
+    justify-content: center;
+}
+
+.left {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.twenty-years {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.image-company {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+/* Заголовок */
+.title-company-text {
+    position: relative;
+    display: inline-block;
+    font-size: 64px;
+}
+
+.title-company-text::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    width: 450px;
+    height: 6px;
+    background: #38FF4F;
+    border-radius: 10px;
+}
+
+/* Блок с градиентом */
+.block-company {
+    grid-column: 1 / 3;
+    grid-row: 2;
+
+    background: linear-gradient(90deg, #000, #1a4d00);
+    color: white;
+    padding: 30px;
+    border-radius: 30px;
+}
+
+
+.company-text {
+    font-size: 40px;
+    line-height: 1.3;
+}
+
+/* Описание */
+.description {
+    grid-column: 1 / 3;
+    grid-row: 3;
+    line-height: 1.6;
+}
+/* Картинка */
+.image-company {
+    background: url('images/lamp.png') center/cover no-repeat;
+    height: 524px;
+    width: 390px;
+    border-radius: 30px;
+    grid-column: 2;
+    grid-row: 4;
+}
+
+/* 20 лет */
+.twenty-years {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+    grid-column: 1;
+    grid-row: 4;
+    font-family: 'PT Mono', monospace;
+    justify-self: center; 
+    align-self: center;
+}
+
+/* Большая цифра 20 */
+.twenty {
+    font-family: 'Century Gothic', sans-serif;
+    font-size: 210px;
+    color: #39d400;
+    line-height: 0.8; /* Подтягиваем нижнюю границу */
+    margin: 0;
+}
+
+/* Контейнер для надписей справа */
+.twenty-text-side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 15px; /* Смещение, чтобы текст был вровень с низом цифры */
+}
+
+/* Слово "лет" */
+.year {
+    font-size: 64px;
+    line-height: 1;
+    margin: 0;
+    text-transform: lowercase; /* На макете строчными */
+    -webkit-text-stroke: 0.5px black; /* Та самая обводка */
+}
+
+/* Надпись "ПОСТАВЛЯЕМ..." */
+.energy {
+    font-size: 32px;
+    line-height: 1.1;
+    margin: 0;
+    white-space: nowrap; /* Чтобы не переносилось */
+}
+
+/* ===== INFO DECOR ===== */
+.InfoDecor {
+    background: url('images/erc.png') center/cover no-repeat;
+    
+    border-radius: 30px;
+    padding: 60px;
+
+    color: white;
+
+    max-width: 1200px;
+    margin: 80px auto;
+
+    overflow: hidden;
+}
+
+.info-top-text {
+    margin-bottom: 50px;
+}
+
+.info-title-green {
+    font-family: 'Russo One', sans-serif;
+    font-size: 40px;
+    color: #2EC500;
+}
+
+.info-title-white {
+    font-family: 'Russo One', sans-serif;
+    font-size: 40px;
+    color: white;
+}
+
+.info-items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.info-item {
+    text-align: center;
+}
+
+.circle {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #9BFF7D, #E8FF3D);
+}
+
+.info-item-title {
+    font-family: 'Russo One', sans-serif;
+    font-size: 32px;
+    color: #1CF300;
+    margin-bottom: 10px;
+}
+
+.info-item-text {
+    font-family: 'PT Mono', monospace;
+    font-size: 20px;
+    color: white;
+}
+
+/* ===== HISTORY ===== */
+
+.title-history {
+    font-family: 'Russo One', sans-serif;
+    font-size: 64px;
+    margin-bottom: 40px;
+}
+
+/* верхняя линия */
+.decor-history {
+    position: relative;
+    height: 320px;
+    margin-top: 40px;
+}
+
+/* 2005 */
+.twentyfife {
+    position: absolute;
+    top: 0;
+    left: 198px;
+
+    font-family: 'Century Gothic', Arial, sans-serif;
+    font-size: 210px;
+    color: #39d400;
+    line-height: 1;
+    margin: 0;
+}
+
+/* 1 апреля */
+.data {
+    position: absolute;
+    top: 220px;
+    left: 505px;
+
+    font-family: 'Century Gothic', Arial, sans-serif;
+    font-size: 48px;
+    color: #39d400;
+    margin: 0;
+}
+
+/* линия */
+.line {
+    position: absolute;
+    top: 289px; 
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #39d400;
+}
+
+/* круг */
+.line::before {
+    content: "";
+    position: absolute;
+    left: 282px;
+    top: -22px;
+
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #9BFF7D, #E8FF3D);
+}
+
+/* текст справа */
+.info {
+    position: absolute;
+    top: 320px;
+    left: 315px;
+
+    font-family: 'Russo One', sans-serif;
+    font-size: 40px;
+    max-width: 850px;
+    margin: 0;
+}
+
+/* нижний блок */
+.info-hitory {
+    display: grid;
+    grid-template-columns: 205px 1fr; 
+    gap: 30px;
+    margin-top: 200px;
+    align-items: start;
+}
+
+/* картинка */
+.image-box {
+    width: 205px;
+    height: 309px;
+    border-radius: 20px;
+    background: url('images/osnovnoe.png') center/cover no-repeat;
+     margin-top: 0;
+}
+
+/* заголовок */
+.title-info-hitory {
+    font-family: 'Russo One', sans-serif;
+    font-size: 40px;
+    color: #39d400;
+    margin-bottom: 10px;
+     margin-top: 0;
+}
+
+/* текст */
+.history-text {
+    font-family: 'PT Mono', monospace;
+    font-size: 32px;
+     margin-top: 0;
+}
+
+/* ===== НОВОСТИ ===== */
+.news-block {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+/* Заголовок секции с линией */
+.title-news-text {
+    font-size: 48px;
+    font-weight: bold;
+    text-transform: uppercase;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 50px;
+}
+
+.title-news-text::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    width: 100%; /* Линия на всю длину заголовка */
+    height: 6px;
+    background: #38FF4F;
+    border-radius: 10px;
+}
+
+/* Сетка для новостей */
+.news-block {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 колонки */
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+/* Сама карточка */
+.news-item {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden; /* Чтобы градиент не вылезал за скругления */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+    border: none; /* Убираем ваш серый border */
+}
+
+.news-item:hover {
+    transform: translateY(-5px);
+}
+
+/* Верхняя часть с датой и градиентом */
+.news-date {
+    background: linear-gradient(90deg, #99ff99, #ccff66);
+    padding: 15px;
+    text-align: center;
+    font-family: 'PT Mono', monospace;
+    font-size: 18px;
+}
+
+/* Текст новости */
+.news-content {
+    padding: 25px;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 1.4;
+    color: #000;
+}
+
+/* Кнопка "Ещё новости" */
+.more-news {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.more-news a {
+    font-family: 'PT Mono', monospace;
+    color: #000;
+    text-decoration: underline;
+    font-size: 20px;
+}
+
+/* Прячем все новости с 4-й и далее */
+.news-block.is-collapsed .news-item:nth-child(n+4) {
+    display: none;
+}
+
+/* ===== POPUP НОВОСТЕЙ ===== */
+
+.news-popup {
+    display: none;
+
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0,0,0,0.6);
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 2000;
+}
+
+.news-popup.show {
+    display: flex;
+}
+
+.news-popup-content {
+    position: relative;
+
+    width: 900px;
+    max-width: 90vw;
+
+    background: white;
+
+    border-radius: 30px;
+
+    padding: 50px;
+}
+
+.news-close {
+    position: absolute;
+
+    top: 20px;
+    right: 20px;
+
+    width: 40px;
+
+    cursor: pointer;
+}
+
+.news-popup-date {
+    font-family: 'PT Mono', monospace;
+    font-size: 24px;
+
+    color: #39d400;
+
+    margin-bottom: 20px;
+}
+
+.news-popup-title {
+    font-family: 'Russo One', sans-serif;
+    font-size: 40px;
+
+    margin-bottom: 30px;
+}
+
+.news-popup-text {
+    font-family: 'PT Mono', monospace;
+    font-size: 24px;
+
+    line-height: 1.6;
+}
+
+/* ===== УСЛУГИ ===== */
+
+.services-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.services-viewport {
+    overflow: hidden;
+    width: 990px; 
+}
+
+.services-track {
+    display: flex;
+    gap: 30px;
+    transition: transform 0.4s ease;
+}
+
+.service-card {
+    min-width: 270px;
+    height: 180px;
+
+    padding: 20px;
+
+    border-radius: 30px;
+    background: linear-gradient(#000, #1a4d00);
+
+    color: white;
+    font-family: 'Russo One', sans-serif;
+    font-size: 32px;
+    line-height: 1.3;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: 0.3s ease; 
+}
+
+.service-card:hover {
+    transform: scale(1.08); 
+}
+
+.services-viewport {
+    overflow: hidden;
+    border-radius: 30px; 
+}
+
+/* стрелки */
+.arrow {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.arrow img {
+    width: 60px;
+}
+
+/* ===== POPUP ===== */
+
+.popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0,0,0,0.6);
+
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup.show {
+    display: flex;
+}
+
+.popup-content {
+    position: relative;
+    transform: scale(0.8);
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.popup.show .popup-content {
+    transform: scale(1);
+    opacity: 1;
+}
+
+#popup-img {
+    width: 800px;
+    max-width: 90vw;
+    border-radius: 30px;
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    cursor: pointer;
+}
+
+.title-contacts-text,
+.title-centers,
+.title-news-text,
+.title-services-text {
+    position: relative;
+    display: inline-block;
+
+    font-size: 64px;
+    font-family: 'Russo One', sans-serif;
+}
+
+.title-contacts-text::after,
+.title-centers::after,
+.title-news-text::after,
+.title-services-text::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+
+    width: 450px;
+    height: 6px;
+    background: #38FF4F;
+    border-radius: 10px;
+}
+
+.centers-block .title-center {
+    font-size: 48px;
+    font-family: 'Russo One', sans-serif;
+}
+
+.address-1,
+.address-2,
+.address-3 {
+    font-family: 'PT Mono', monospace;
+    font-size: 32px;
+
+        position: relative;
+        padding-bottom: 20px; 
+}
+
+.address-1::before {
+    content: "";
+    position: absolute;
+    left: 0;
+
+    width: 450px;
+    height: 2px;
+    background: #000000;
+    border-radius: 10px;
+}
+
+.address-1::after,
+.address-2::after,
+.address-3::after {
+        content: "";
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+
+    width: 450px;
+    height: 2px;
+    background: #000000;
+    border-radius: 10px;
+}
+
+
+.number {
+    font-size: 32px;
+    color: #39d400;
+}
+
+.centers-block {
+    margin-top: 40px;
+    max-width: 700px;
+}
+
+/* ===== FOOTER ===== */
+/* Зеленая полоса */
+.green-line {
+    background: #38FF4F;
+    border-radius: 10px;
+    height: 6px; 
+    margin: 80px 0; 
+    width: 100%;
+}
+
+/* Основной контейнер подвала */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 20px 0;
+    gap: 70px;
+}
+
+.footer-column {
+    flex: 1;
+}
+
+/* Заголовки: Ссылки и Разработали */
+.footer-column h2 {
+    font-family: 'Russo One', sans-serif;
+    font-size: 48px;
+    margin-bottom: 25px;
+}
+
+/* Иконки соцсетей */
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.social-icons img {
+    width: 60px; /* Отрегулируйте размер под макет */
+    height: auto;
+}
+
+/* Текст разработчиков */
+.developers-info p {
+    font-family: 'PT Mono', monospace;
+    font-size: 32px;
+    line-height: 1.4;
+    margin: 10px 0;
+}
+
+
+/* ===== TABLET ===== */
+
+@media (max-width: 1024px) {
+
+.container {
+    padding: 0 30px;
+}
+
+/* ABOUT */
+
+.AboutTheCompany .container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+}
+
+.block-company,
+.description,
+.image-company,
+.twenty-years {
+    grid-column: auto;
+    grid-row: auto;
+}
+
+.image-company {
+    width: 100%;
+    max-width: 350px;
+    justify-self: center;
+}
+
+/* HISTORY */
+
+.decor-history {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.twentyfife,
+.data,
+.line,
+.info {
+    position: static;
+}
+
+.twentyfife {
+    font-size: 160px;
+}
+
+.data {
+    font-size: 36px;
+}
+
+.info {
+    font-size: 28px;
+    max-width: 100%;
+}
+
+.line {
+    width: 100%;
+    height: 2px;
+}
+
+.info-hitory {
+    grid-template-columns: 1fr;
+}
+
+/* NEWS */
+
+.news-block {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+/* SERVICES */
+
+.services-viewport {
+    width: 690px;
+}
+
+/* FOOTER */
+
+.footer {
+    flex-direction: column;
+    gap: 40px;
+}
+
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 480px) {
+
+  .container {
+      padding: 0 16px; /* 16px — золотой стандарт для мобильных */
+      box-sizing: border-box;
+  }
+
+  /* HEAD */
+  .head-title {
+      left: 16px;
+      bottom: 24px;
+      /* Использован clamp, чтобы шрифт плавно уменьшался на экранах меньше 360px */
+      font-size: clamp(28px, 8vw, 36px); 
+      line-height: 1.2;
+  }
+
+  .subtitle-head {
+      font-size: 15px;
+      line-height: 1.4;
+  }
+
+  /* TITLES */
+  .title-company-text,
+  .title-history,
+  .title-news-text,
+  .title-services-text,
+  .title-contacts-text,
+  .title-centers {
+      font-size: clamp(24px, 6vw, 28px);
+      line-height: 1.3;
+  }
+
+  /* Декоративная линия теперь адаптивная и не вызовет багов */
+  .title-company-text::after,
+  .title-news-text::after,
+  .title-services-text::after,
+  .title-contacts-text::after,
+  .title-centers::after {
+      width: 100%;
+      max-width: 180px; /* Линия не станет длиннее 180px */
+  }
+
+  /* TEXT */
+  p,
+  li,
+  .history-text,
+  .description {
+      font-size: 15px; /* 18px на мобильном — это слишком крупно, ухудшает читаемость */
+      line-height: 1.5;
+  }
+
+  /* ABOUT */
+  .company-text {
+      font-size: 18px;
+      line-height: 1.4;
+  }
+
+  .twenty-years {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+  }
+
+  .twenty {
+      font-size: clamp(70px, 20vw, 90px); /* 120px гарантированно сломает экран 320px */
+      line-height: 1;
+  }
+
+  .year {
+      font-size: 28px;
+      line-height: 1.2;
+  }
+
+  .energy {
+      font-size: 16px;
+      white-space: normal;
+  }
+
+  .image-company {
+      width: 100%;
+      height: auto; /* Авто-высота сохранит пропорции фотографии */
+      aspect-ratio: 16 / 9; /* Задает правильное мобильное соотношение сторон */
+      object-fit: cover; /* Картинка красиво заполнит блок без искажений */
+  }
+
+  /* INFO */
+  .InfoDecor {
+      padding: 24px 16px;
+  }
+
+  .info-items {
+      grid-template-columns: 1fr;
+      gap: 20px;
+  }
+
+  .info-title-green,
+  .info-title-white {
+      font-size: 22px;
+  }
+
+  .info-item-title {
+      font-size: 18px;
+  }
+
+  .info-item-text {
+      font-size: 15px;
+  }
+
+  /* HISTORY */
+  .decor-history {
+      height: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+  }
+
+  .twentyfife,
+  .data,
+  .line,
+  .info {
+      position: static;
+  }
+
+  .twentyfife {
+      font-size: clamp(60px, 18vw, 80px);
+      line-height: 1;
+  }
+
+  .data {
+      font-size: 22px;
+  }
+
+  .info {
+      font-size: 18px;
+  }
+
+  .info-hitory {
+      grid-template-columns: 1fr;
+      margin-top: 40px;
+      gap: 20px;
+  }
+
+  .image-box {
+      width: 100%;
+      max-width: 100%; /* Позволяем картинке занять всю ширину колонки */
+      height: auto;
+  }
+
+  .line::before {
+    content: "";
+    position: absolute;
+    left: 282px;
+    top: -12px;
+    width: 44px;
+    height: 44px;
+    }
+
+    .line::before {
+    content: "";
+    position: absolute;
+    left: 20px;         /* Смещение кружка слева направо (подберите на глаз) */
+    top: 58%;           /* Выравнивание точно по центру линии по вертикали */
+    transform: translateY(-50%); /* Идеальный центр независимо от высоты кружка */
+    width: 16px;       
+    height: 16px;       
+
+}
+
+  /* NEWS */
+  .news-block {
+      grid-template-columns: 1fr;
+      gap: 20px;
+  }
+
+  .news-popup-content {
+      padding: 20px;
+      width: 90vw; /* Защита контента поп-апа от вылезания */
+      box-sizing: border-box;
+  }
+
+  .news-popup-title {
+      font-size: 22px;
+  }
+
+  .news-popup-text {
+      font-size: 15px;
+  }
+
+  /* SERVICES */
+  .services-wrapper {
+      gap: 10px;
+      display: flex;
+      justify-content: center;
+  }
+
+  /* Слайдер лучше делать резиновым от ширины экрана */
+  .services-viewport {
+      width: 100%; 
+      max-width: 280px; 
+  }
+
+  .service-card {
+      min-width: 100%; /* Карточка адаптируется под вьюпорт */
+      height: 140px;
+      font-size: 18px;
+      box-sizing: border-box;
+  }
+
+  .arrow img {
+      width: 30px;
+  }
+
+  #popup-img {
+      width: 92vw;
+      height: auto;
+  }
+
+  /* CONTACTS */
+  .number {
+      font-size: 20px;
+  }
+
+  .title-center {
+    font-size: 18px !important;
+    margin-bottom: 5px; 
+}
+
+  .address-1,
+  .address-2,
+  .address-3 {
+      font-size: 15px;
+  }
+
+  .address-1::after,
+  .address-2::after,
+  .address-3::after {
+      width: 100%;
+  }
+
+/* FOOTER */
+.footer {
+    display: flex;            /* Включаем Flexbox, если не был включен ранее */
+    flex-direction: column;
+    align-items: center;      /* Центрирует колонки/блоки по горизонтали */
+    justify-content: center;   /* Центрирует по вертикали (если задана высота) */
+    text-align: center;       /* Центрирует текст внутри параграфов и заголовков */
+    gap: 10px;
+    padding: 30px 16px;
+}
+
+/* Если внутри .footer есть контейнеры для иконок или логотипов */
+.social-icons, 
+.logos-container, 
+.footer-column {
+    display: flex;
+    justify-content: center;  /* Центрирует иконки в ряд по центру */
+    align-items: center;
+    flex-wrap: wrap;          /* Чтобы иконки красиво переносились, если не влезают */
+    gap: 15px;                /* Расстояние между иконками */
+    width: 100%;              /* Занимает всю ширину для корректного выравнивания */
+}
+
+.footer-column h2 {
+    font-size: 24px;
+    width: 100%;              /* Чтобы заголовок точно встал по центру */
+}
+
+.developers-info p {
+    font-size: 14px;
+    margin: 8px 0;            /* Небольшие отступы между строками текста */
+}
+
+.social-icons img {
+    width: 40px;
+}
+}
